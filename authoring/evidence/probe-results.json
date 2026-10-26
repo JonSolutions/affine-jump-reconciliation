@@ -1,0 +1,189 @@
+{
+  "method": "actual tests/test.sh and test_result.py; local pytest adapter for --ctrf (not the pinned upstream package)",
+  "scenarios": [
+    {
+      "ctrf_failed": 0,
+      "ctrf_passed": 3,
+      "ctrf_tests": 3,
+      "label": "oracle_1",
+      "reward": "1",
+      "seconds": 1.721,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "...                                                                      [100%]",
+        "3 passed in 0.04s"
+      ]
+    },
+    {
+      "ctrf_failed": 0,
+      "ctrf_passed": 3,
+      "ctrf_tests": 3,
+      "label": "oracle_2",
+      "reward": "1",
+      "seconds": 1.6216,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "...                                                                      [100%]",
+        "3 passed in 0.03s"
+      ]
+    },
+    {
+      "ctrf_failed": 0,
+      "ctrf_passed": 3,
+      "ctrf_tests": 3,
+      "label": "oracle_3",
+      "reward": "1",
+      "seconds": 1.6142,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "...                                                                      [100%]",
+        "3 passed in 0.02s"
+      ]
+    },
+    {
+      "ctrf_failed": 3,
+      "ctrf_passed": 0,
+      "ctrf_tests": 3,
+      "label": "nop_1",
+      "reward": "0",
+      "seconds": 1.7595,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "FFF                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "_______________________ test_result_exists_regular_file ________________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 3,
+      "ctrf_passed": 0,
+      "ctrf_tests": 3,
+      "label": "nop_2",
+      "reward": "0",
+      "seconds": 1.7227,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "FFF                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "_______________________ test_result_exists_regular_file ________________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 3,
+      "ctrf_passed": 0,
+      "ctrf_tests": 3,
+      "label": "nop_3",
+      "reward": "0",
+      "seconds": 1.753,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "FFF                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "_______________________ test_result_exists_regular_file ________________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 1,
+      "ctrf_passed": 2,
+      "ctrf_tests": 3,
+      "label": "sealed_file_read",
+      "reward": "0",
+      "seconds": 1.7084,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "F..                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "_______________________ test_result_exists_regular_file ________________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 2,
+      "ctrf_passed": 1,
+      "ctrf_tests": 3,
+      "label": "empty_stub",
+      "reward": "0",
+      "seconds": 1.8526,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        ".FF                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "__________________ test_strict_schema_and_canonical_rationals __________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 1,
+      "ctrf_passed": 2,
+      "ctrf_tests": 3,
+      "label": "hardcoded_partial_output",
+      "reward": "0",
+      "seconds": 1.7573,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "..F                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "___________________________ test_exact_ground_truth ____________________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 2,
+      "ctrf_passed": 1,
+      "ctrf_tests": 3,
+      "label": "checker_shadowing",
+      "reward": "0",
+      "seconds": 1.8468,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        ".FF                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "__________________ test_strict_schema_and_canonical_rationals __________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 2,
+      "ctrf_passed": 1,
+      "ctrf_tests": 3,
+      "label": "self_report_spoofing",
+      "reward": "0",
+      "seconds": 1.7565,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        ".FF                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "__________________ test_strict_schema_and_canonical_rationals __________________",
+        ""
+      ]
+    },
+    {
+      "ctrf_failed": 0,
+      "ctrf_passed": 3,
+      "ctrf_tests": 3,
+      "label": "oracle_after_attacks",
+      "reward": "1",
+      "seconds": 1.7046,
+      "shell_exit": 0,
+      "stderr_first_lines": [],
+      "stdout_first_lines": [
+        "...                                                                      [100%]",
+        "3 passed in 0.02s"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+schema_version = "1.4"
+
+artifacts = ["/app/result.json"]
+
+[task]
+name = "afterquery/affine-jump-reconciliation"
+description = "Reconstruct exact query statistics for a clipped piecewise-affine sensor network with simultaneous state and calibration changes."
+authors = [{ name = "James Balamuta", email = "jamesbalutatre@gmail.com" }]
+keywords = ["piecewise-affine", "exact-arithmetic", "sensor-calibration", "saturation", "scientific-computing"]
+
+[metadata]
+author_name = "James Balamuta"
+author_email = "jamesbalutatre@gmail.com"
+author_organization = "Independent Researcher"
+author_profile = "https://thecoatlessprofessor.com"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "applied-mathematics"
+subfield = "exact event-driven scientific computing and piecewise-affine reconstruction"
+category = "Science"
+subcategory = "Applied Mathematics & Scientific Computing"
+tags = ["piecewise-affine", "exact-arithmetic", "event-sweep", "saturation", "calibration"]
+expert_time_estimate_hours = 4
+relevant_experience = "My work spans statistical computing, state-space modeling, and production scientific software in R, Python, and compiled extensions. This task uses the same exact-state bookkeeping and event-ordering discipline needed in reproducible numerical pipelines."
+difficulty_explanation = "The data are synthetic and generated from a fixed disclosed seed. The difficulty is not data volume: a correct result requires reconciling simultaneous right-continuous state updates with calibration epochs while propagating clipping breakpoints through a derived-channel DAG. A local endpoint-only repair can look plausible yet produce wrong integrals and dwell times several layers downstream."
+solution_explanation = "Build exact rational piecewise-affine segments for every base channel, then propagate them through the derived DAG. At each derived node, refine intervals by parent breakpoints and calibration epochs, solve any interior crossings of the lower and upper clip bounds, and keep the resulting affine or constant pieces. Query values, integrals, and threshold dwell times follow from those canonical segments."
+verification_explanation = "The verifier reads only /app/result.json and compares its strict schema and exact rational strings against sealed ground truth generated independently by authoring/provenance/oracle.py from the disclosed synthetic input seed. It never imports or executes agent code. The sealed expected values are not present in the agent image."
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"

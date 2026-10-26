@@ -1,0 +1,52 @@
+{
+  "kind": "local hand-built strategies (NOT real AI-agent easiness probe)",
+  "results": [
+    {
+      "failed": 1,
+      "label": "untouched_starter",
+      "passed": 2,
+      "reward": "0",
+      "stdout_first_lines": [
+        "..F                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "___________________________ test_exact_ground_truth ____________________________"
+      ],
+      "time_seconds": 1.7344
+    },
+    {
+      "failed": 1,
+      "label": "endpoint_only_saturation",
+      "passed": 2,
+      "reward": "0",
+      "stdout_first_lines": [
+        "..F                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "___________________________ test_exact_ground_truth ____________________________"
+      ],
+      "time_seconds": 1.8297
+    },
+    {
+      "failed": 1,
+      "label": "left_sided_calibration_epochs",
+      "passed": 2,
+      "reward": "0",
+      "stdout_first_lines": [
+        "..F                                                                      [100%]",
+        "=================================== FAILURES ===================================",
+        "___________________________ test_exact_ground_truth ____________________________"
+      ],
+      "time_seconds": 1.8338
+    },
+    {
+      "failed": 0,
+      "label": "reference_after_shallow_probes",
+      "passed": 3,
+      "reward": "1",
+      "stdout_first_lines": [
+        "...                                                                      [100%]",
+        "3 passed in 0.02s"
+      ],
+      "time_seconds": 1.7726
+    }
+  ]
+}
